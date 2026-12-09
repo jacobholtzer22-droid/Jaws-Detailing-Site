@@ -746,6 +746,16 @@ export const site = {
   footer: {
     credit: "Site by Align and Acquire",
   },
+
+  /* Google Ads conversion tracking (account 526-716-9245). Labels are the
+   * ENABLED primary WEBPAGE actions "Contact" (form) and "Click to call". */
+  tracking: {
+    googleAdsId: "AW-18344669424",
+    conversions: {
+      form: "AW-18344669424/IyGfCLDy39UcEPDhtatE",
+      call: "AW-18344669424/w4k2CLPy39UcEPDhtatE",
+    },
+  },
 } as const;
 
 export type Site = typeof site;

@@ -6,6 +6,7 @@ import { businessJsonLd, jsonLdScript } from "@/lib/jsonld";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MobileCtaBar from "@/components/MobileCtaBar";
+import GoogleTag from "@/components/GoogleTag";
 import "./globals.css";
 
 /* Display: Archivo loaded with the width axis so we can run it expanded
@@ -46,6 +47,7 @@ export default function RootLayout({
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <head>
         <script defer src="https://www.alignandacquire.com/t/s/jaws-auto-detailing.js"></script>
+        <GoogleTag />
       </head>
       <body className="bg-ink font-body text-bone antialiased">
         {/* LocalBusiness structured data (derived from site.config). */}

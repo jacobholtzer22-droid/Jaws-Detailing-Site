@@ -60,6 +60,11 @@ export default function ContactForm() {
 
       if (!res.ok) throw new Error(`Request failed: ${res.status}`);
       setStatus("success");
+      // Google Ads form conversion, only after the CRM accepted the lead.
+      const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+      if (typeof w.gtag === "function") {
+        w.gtag("event", "conversion", { send_to: site.tracking.conversions.form });
+      }
     } catch {
       // Keep the user's typed input on failure — never wipe it.
       setStatus("error");
