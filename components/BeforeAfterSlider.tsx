@@ -123,7 +123,7 @@ export default function BeforeAfterSlider() {
       <div className="container-page">
         <div className="mx-auto max-w-2xl text-center">
           <p className="eyebrow mb-4">{beforeAfter.eyebrow}</p>
-          <h2 className="h-display text-[length:clamp(1.5rem,7vw,1.875rem)]/[1.2] text-bone sm:text-4xl">
+          <h2 className="h-display text-[length:clamp(1.5rem,7vw,1.875rem)] leading-[1.2] text-bone sm:text-4xl">
             {beforeAfter.heading}
           </h2>
           <p className="mt-4 text-base text-steel-light">{beforeAfter.sub}</p>
